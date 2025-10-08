@@ -72,7 +72,7 @@ body {
 
 .form .checkbox {
   margin-right: 6px;
-  accent-color: #0066ff; /* hiện đại, giống ảnh */
+  accent-color: #0066ff; 
 }
 
 .form label {
@@ -121,3 +121,70 @@ body {
     gap: 15px;
   }
 }
+
+/* resign.css */
+.error-message {
+    color: red;
+    font-size: 0.85em;
+    margin: 5px 0 10px 0;
+    text-align: left;
+}
+
+.success-message {
+    color: green;
+    font-size: 1em;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid green;
+    background-color: #e6ffe6;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    font-size: 0.9em;
+    margin: 10px 0;
+}
+
+.checkbox-label input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+.form input {
+    /* width: 100%; */
+    box-sizing: border-box;
+    margin-bottom: 5px;
+}
+
+.name-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.name-group input {
+    flex: 1;
+    margin-bottom: 0;
+    padding: 12px;
+    border-radius: 7px;
+    border: 1px solid #ddd;
+}
+
+
+.error-list {
+  margin-top: 5px;
+  padding: 8px 10px;
+  border: 1px solid #e74c3c;
+  border-radius: 6px;
+  background: #fdecea;
+}
+
+.error {
+  color: #e74c3c;
+  font-size: 14px;
+  margin: 3px 0;
+  line-height: 1.4;
+}
+
